@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mathar-2011-a117187-recurrence:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+      },
+      "lineage": "collected:mathar-2011-a117187-recurrence:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mathar-2011-a117187-recurrence",
+      "scope": "in_scope",
+      "statement": "For all $m\\ge0$,\n\\begin{equation}\n a_{2m}=a_{2m+1}=\\binom{2m+2}{m}.\n\\end{equation}\nFor every $n\\ge3$, the coefficients satisfy Mathar's recurrence:\n\\begin{equation}\n\\begin{aligned}\n (n+4)(31n-12)a_n &+ (37n^2+24n-156)a_{n-1}\\\\\n &-4(31n^2+81n+24)a_{n-2}\\\\\n &-4(37n+24)(n-1)a_{n-3}=0.\n\\end{aligned}\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+      "toolchain": null,
+      "version": 3,
+      "work": "mathar-2011-a117187-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mathar-2011-a117187-recurrence:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+      },
+      "lineage": "collected:mathar-2011-a117187-recurrence:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mathar-2011-a117187-recurrence",
+      "scope": "in_scope",
+      "statement": "The dimension of $V_d(r,h)$ is unchanged if the recurrence is required only for sufficiently large $n$. It is zero for $h=0$, and $[r-3d+2]_+$ for $h=1$. For $h\\ge2$ it equals\n\\begin{equation}\n \\begin{cases}\n 0 & r<d,\\\\\n k(h-2)+[h-2(d-k)+1]_+ & r=d+k,\\quad 0\\le k<d,\\\\\n h(r+1-d)+1-2d & r\\ge 2d.\n \\end{cases}\n\\end{equation}\nIn particular the least orders at degrees at most one and two are $3d-1$ and $2d-1$, respectively. At each minimum the recurrence is unique up to scale. The least order with unrestricted degree is $d$, where the least possible degree is $2d$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+      "toolchain": null,
+      "version": 3,
+      "work": "mathar-2011-a117187-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mathar-2011-a117187-recurrence:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+      },
+      "lineage": "collected:mathar-2011-a117187-recurrence:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mathar-2011-a117187-recurrence",
+      "scope": "in_scope",
+      "statement": "Let $B=\\sum_{n\\ge0}q_nx^n$ and let $u_n$ be the number of length-$n$ binary words with strictly more ones than zeros \\cite[Name and Formula]{majority}. Then Mathar's two row-sum conjectures \\cite[third and fourth Formula lines]{row} hold:\n\\begin{align}\nq_n&=u_n+u_{n+1} &&(n\\ge0),\\\\\n0&=-(n+1)q_n+(n+1)q_{n-1}+2(3n-2)q_{n-2}\\notag\\\\\n &\\hphantom{={}}-4nq_{n-3}+8(3-n)q_{n-4} &&(n\\ge4).\n\\end{align}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+      "toolchain": null,
+      "version": 3,
+      "work": "mathar-2011-a117187-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:mathar-2011-a117187-recurrence:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+      },
+      "lineage": "collected:mathar-2011-a117187-recurrence:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mathar-2011-a117187-recurrence",
+      "scope": "in_scope",
+      "statement": "The strict-majority counts satisfy Mathar's later recurrence \\cite[Formula, 23 September 2021]{majority}: for $n\\ge3$,\n\\[\nnu_n+2(1-n)u_{n-1}+4(1-n)u_{n-2}+8(n-2)u_{n-3}=0.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+      "toolchain": null,
+      "version": 3,
+      "work": "mathar-2011-a117187-recurrence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:mathar-2011-a117187-recurrence:3:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+      },
+      "lineage": "collected:mathar-2011-a117187-recurrence:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mathar-2011-a117187-recurrence",
+      "scope": "in_scope",
+      "statement": "Barry's binomial and Bessel formulas for the columns of $T$ hold. The inverse array is Barry's stated Riordan inverse, with row and diagonal generating functions $(1-x^2)/(1+x^2+x^4)$ and $(1-x^2)/(1+x+x^2)$, respectively.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+      "toolchain": null,
+      "version": 3,
+      "work": "mathar-2011-a117187-recurrence"
+    }
+  ]
+}

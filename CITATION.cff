@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a117187-recurrence?version=3"
+license: "CC-BY-4.0"

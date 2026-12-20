@@ -1,0 +1,23 @@
+{
+  "id": "mathar-2011-a117187-recurrence",
+  "revision": 3,
+  "problem_ids": [
+    "mathar-2011-a117187-recurrence"
+  ],
+  "topic": "Mathar's conjectured recurrence for the offset-zero coefficients of OEIS A117187",
+  "title": "Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Richard J. Mathar's conjecture in OEIS A117187 (revision 9, third Formula line, 10 December 2011) for every n ≥ 3 by reducing the recurrence to the binomial coefficients in Paul Barry's Catalan convolution (2012, Example 14, p. 19). Up to scale, Mathar's four-term relation is the unique recurrence of order at most three and degree at most two. We determine the dimension of the recurrence space for every order and degree bound when each binomial coefficient is repeated any fixed number of times. We also prove Mathar's two row-sum conjectures.",
+  "summary": "Repeating binom(2m+2,m) in blocks of length d gives minimum order d at unrestricted degree, 2d−1 at degree at most two and 3d−1 at degree at most one. The recurrence at each of the last two minima is unique up to scale. The case d = 2 explains Mathar's diagonal recurrence. The row sums count strict majorities at two consecutive word lengths.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S3/Constants/Moments/A117187MatharRecurrence.lean#L165"
+}

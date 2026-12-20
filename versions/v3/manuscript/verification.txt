@@ -1,0 +1,8 @@
+Integer series: root square and both quotient identities through degree 257.
+OEIS A117187 revision 9: coefficients agree for n = 0..30.
+Paired binomial formula: agrees for n = 0..257.
+Mathar diagonal recurrence: residual zero for n = 3..257.
+Row binomial formula and strict-majority sum: agree for n = 0..257.
+Mathar row recurrence: residual zero for n = 4..257.
+300 nullities agree modulo 1000003 using rows r through r+119.
+Block lengths 1..5, orders 0..3d, degrees 0..5.
