@@ -5,13 +5,15 @@
 We prove Richard J. Mathar's conjecture in OEIS A117187 (revision 9, third Formula line, 10 December 2011) for every n ≥ 3 by reducing the recurrence to the binomial coefficients in Paul Barry's Catalan convolution (2012, Example 14, p. 19). Up to scale, Mathar's four-term relation is the unique recurrence of order at most three and degree at most two. We determine the dimension of the recurrence space for every order and degree bound when each binomial coefficient is repeated any fixed number of times. We also prove Mathar's two row-sum conjectures.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25440611](https://doi.org/10.5281/zenodo.25440611)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25440610](https://doi.org/10.5281/zenodo.25440610)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [mathar-2011-a117187-recurrence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a117187-recurrence?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a117187-recurrence?version=3
+Haobo Ma, Wenlin Zhang (2026). Sharp order and degree bounds for Mathar's conjectured recurrence on Barry's Catalan diagonals. Mathesis, version 3. https://doi.org/10.5281/zenodo.25440611
 
 ## Statement progress
 
